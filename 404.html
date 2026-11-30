@@ -3,7 +3,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&family=Instrument+Serif:ital@1&family=JetBrains+Mono:wght@400;500&display=swap">
 <style>
-:root{--bg:#fbf4e7;--card:#f0e7d8;--ink:#151413;--mut:#6d675c;--y:#ffd400;--gold:#a87b00}
+:root{--bg:#fbf4e7;--card:#f0e7d8;--ink:#151413;--mut:#6d675c;--y:#ffd400;--gold:#7d5c00}
 *{box-sizing:border-box}
 html,body{height:100%}
 body{margin:0;background:var(--bg);color:var(--ink);font-family:Archivo,system-ui,sans-serif;-webkit-font-smoothing:antialiased;display:flex;flex-direction:column}
@@ -22,10 +22,12 @@ h1 em{font-family:"Instrument Serif",serif;font-weight:400;font-style:italic;tex
 .btn.primary{background:var(--ink);color:var(--y)}
 .btn.primary:hover{background:#2a2825}
 .btn:focus-visible{outline:3px solid var(--y);outline-offset:3px}
+.skip{position:absolute;left:12px;top:-60px;z-index:10000;padding:10px 16px;border-radius:10px;background:#ffd400;color:#0b0b0a;font:600 15px/1.2 system-ui,sans-serif;text-decoration:none}.skip:focus{top:12px;outline:3px solid #0b0b0a;outline-offset:2px}
 </style></head>
 <body>
+<a class="skip" href="#main">Skip to content</a>
 <header class="hd"><a href="/" aria-label="Prime Eatery home" style="display:flex;align-items:center;gap:10px"><img src="/brand/logo.png" alt="" width="48" height="48">Prime Eatery</a></header>
-<main>
+<main id="main">
 <p class="eb">Error 404</p>
 <h1>Page not <em>found</em></h1>
 <p class="sub">Sorry, we could not find that page. It may have moved, or the link may be out of date.</p>
