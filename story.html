@@ -907,15 +907,15 @@ input[type=range]::-moz-range-thumb{width:14px;height:14px;border-radius:50%;bac
 .fx-logo{display:inline-flex;align-items:center;gap:12px;font-weight:900;font-stretch:118%;text-transform:uppercase;font-size:20px;letter-spacing:.01em;color:#fff;text-decoration:none}
 .fx-logo img{width:44px;height:44px}
 .fx-brand p{margin:14px 0 0;max-width:34ch;font-size:13.5px;line-height:1.6;color:#8e8a83}
-.fx-brand .fx-ad{margin-top:16px;font-size:12.5px;color:#6f6b65}
-.fx-col h4{margin:4px 0 16px;font-size:14px;font-weight:600;color:#fff;letter-spacing:-.005em;font-family:inherit;text-transform:none}
+.fx-brand .fx-ad{margin-top:16px;font-size:12.5px;color:#8a857d}
+.fx-col h2,.fx-col h4{line-height:1.3;margin:4px 0 16px;font-size:14px;font-weight:600;color:#fff;letter-spacing:-.005em;font-family:inherit;text-transform:none}
 .fx-col ul{list-style:none;margin:0;padding:0;display:grid;gap:12px}
 .fx-a{position:relative;display:inline-block;color:#8e8a83;font-size:13.5px;text-decoration:none;transition:color .35s cubic-bezier(.2,.7,.2,1)}
 .fx-a span{position:relative;display:inline-block;padding-bottom:3px}
 .fx-a span::after{content:"";position:absolute;left:0;right:0;bottom:0;height:1px;background:currentColor;transform:scaleX(0);transform-origin:right;transition:transform .45s cubic-bezier(.2,.7,.2,1)}
 .fx-a:hover,.fx-a:focus-visible{color:#fff}
 .fx-a:hover span::after,.fx-a:focus-visible span::after{transform:scaleX(1);transform-origin:left}
-.fx-bot{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:20px;margin-top:clamp(40px,5vw,64px);padding-top:22px;border-top:1px solid rgba(242,239,232,.08);font-size:12.5px;color:#6f6b65}
+.fx-bot{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:20px;margin-top:clamp(40px,5vw,64px);padding-top:22px;border-top:1px solid rgba(242,239,232,.08);font-size:12.5px;color:#8a857d}
 .fx-b-l{justify-self:start}.fx-b-r{justify-self:end;text-align:right}
 .fx-credit{justify-self:center;display:inline-flex;align-items:center;gap:10px;color:#8e8a83;text-decoration:none;white-space:nowrap;transition:color .35s}
 .fx-credit b{font-weight:600;color:#d6d3cc;letter-spacing:.01em;transition:color .35s}
@@ -1292,7 +1292,7 @@ html,body{scrollbar-width:none;-ms-overflow-style:none}html::-webkit-scrollbar,b
 .g-ord .g-h{font-size:clamp(56px,6vw,96px)}
 .g-steps{display:grid;margin-top:30px;border-top:1px solid var(--g-line);max-width:540px}
 .g-steps button{position:relative;display:grid;grid-template-columns:44px 1fr;gap:4px;align-items:baseline;padding:18px 0;border:0;border-bottom:1px solid var(--g-line);background:none;color:#f2efe8;text-align:left;cursor:pointer}
-.g-steps i{font:800 11px var(--f);font-style:normal;letter-spacing:.14em;color:#5f5c58;transition:color .3s}
+.g-steps i{font:800 11px var(--f);font-style:normal;letter-spacing:.14em;color:#8a857d;transition:color .3s}
 .g-steps b{display:block;font-family:var(--disp);font-weight:400;font-size:22px;text-transform:uppercase;letter-spacing:.01em;color:#8a8780;transition:color .3s}
 .g-steps small{display:block;max-height:0;overflow:hidden;opacity:0;margin-top:0;color:var(--g-mut);font-size:14px;line-height:1.6;transition:max-height .5s var(--ease),opacity .4s,margin .4s}
 .g-steps u{position:absolute;left:0;bottom:-1px;height:2px;width:100%;background:var(--accent);transform:scaleX(0);transform-origin:left}
@@ -1989,7 +1989,7 @@ html,body{scrollbar-width:none;-ms-overflow-style:none}html::-webkit-scrollbar,b
  /* footer */
  .fx-top{text-align:center}
  .fx-brand{display:grid;justify-items:center}
- .fx-col h4{text-align:center}
+ .fx-col h2,.fx-col h4{text-align:center}
  .fx-col ul{align-items:center}
  .fx-bot{text-align:center;justify-content:center}
  .fx{padding-bottom:0!important}
@@ -2101,6 +2101,7 @@ html,body{scrollbar-width:none;-ms-overflow-style:none}html::-webkit-scrollbar,b
 .sp-man-t{margin:0;font-family:"Instrument Serif",Georgia,serif;font-size:clamp(32px,3.9vw,64px);line-height:1.18;letter-spacing:-.01em;color:#f2efe8}
 .sp-man-t .w{opacity:.16;transition:opacity .35s,color .35s}
 .sp-man-t .w.on{opacity:1}
+@media (prefers-reduced-motion:reduce){.sp-man-t .w{opacity:1}}
 .sp-man-t .w.k{font-style:italic;color:var(--accent)}
 
 /* night: horizontal */
@@ -2273,6 +2274,7 @@ footer.fx{position:relative;z-index:1}
 .sp-hero .g-eb{justify-content:flex-start!important}
 @media (min-width:701px) and (max-width:1100px) and (orientation:portrait){.sp-h1{font-size:14vw}.sp-lead{font-size:17px;max-width:44ch}.sp-hero .g-eb{font-size:12px}.sp-hero-in{padding-bottom:90px}}
 @media (max-width:420px){.sp-hero .g-eb{font-size:9.5px;letter-spacing:.14em;gap:8px}.sp-hero .g-eb>*{white-space:nowrap}}
+.skip{position:absolute;left:12px;top:-60px;z-index:10000;padding:10px 16px;border-radius:10px;background:#ffd400;color:#0b0b0a;font:600 15px/1.2 system-ui,sans-serif;text-decoration:none}.skip:focus{top:12px;outline:3px solid #0b0b0a;outline-offset:2px}
 </style>
 
 <style id="slider-fix">
@@ -2285,7 +2287,8 @@ footer.fx{position:relative;z-index:1}
 .g-card:hover,.hc-i:hover,.sp-n2c:hover,.evc:hover,.ig3-t:hover{transform:none!important}
 .g-card:hover .g-card-ph img,.hc-i:hover .hc-ph img,.evc:hover .ph img,.ig3-t:hover img,.g-card:hover .g-card-tag,.sp-n2c:hover .sp-n2ph img,.card:hover img,.card:hover{transform:none!important}
 .g-card,.hc-i,.sp-n2c,.card{transition:none!important}}
-</style><style id="lh-fix">/* tall display headings never touch between lines */.hero-copy h1,.g-h,.hc-h,.cm-hd h3,.igc-l,.sp-h1,.sp-row-tx h3,.sp-n2c h3,.g-card-tx h3,.cb-h,.sp-cta h2,.sp-man-t,main h1,.ft .big,.top h1{line-height:1.06!important}.hero-copy h1{letter-spacing:.005em}@media (max-width:380px){header .ord{padding:0 12px!important;font-size:12px!important;height:38px!important}header .brand img{width:38px;height:38px}}</style><style id="perf">/* perf: offscreen sections stop animating; touch devices skip costly blur */.pz-off,.pz-off *{animation-play-state:paused!important}@media (hover:none),(pointer:coarse){body *:not(header):not(.hdr):not(.g-hdr){-webkit-backdrop-filter:none!important;backdrop-filter:none!important}}img{content-visibility:auto}</style></head><body><header class="hdr" id="hdr">
+</style><style id="lh-fix">/* tall display headings never touch between lines */.hero-copy h1,.g-h,.hc-h,.cm-hd h3,.igc-l,.sp-h1,.sp-row-tx h3,.sp-n2c h3,.g-card-tx h3,.cb-h,.sp-cta h2,.sp-man-t,main h1,.ft .big,.top h1{line-height:1.06!important}.hero-copy h1{letter-spacing:.005em}@media (max-width:380px){header .ord{padding:0 12px!important;font-size:12px!important;height:38px!important}header .brand img{width:38px;height:38px}}</style><style id="perf">/* perf: offscreen sections stop animating; touch devices skip costly blur */.pz-off,.pz-off *{animation-play-state:paused!important}@media (hover:none),(pointer:coarse){body *:not(header):not(.hdr):not(.g-hdr){-webkit-backdrop-filter:none!important;backdrop-filter:none!important}}img{content-visibility:auto}</style></head><body>
+<a class="skip" href="#top">Skip to content</a><header class="hdr" id="hdr">
   <div class="wide hdr-in">
     <a class="brand" href="index.html" aria-label="Prime Eatery home"><img src="brand/logo.png" alt="" width="52" height="52">Prime Eatery</a>
     <nav class="nav" aria-label="Main"><a href="menu.html">Menu</a><a href="story.html">Our story</a><a href="index.html#catering">Catering</a><a href="index.html#reviews">Reviews</a><a href="index.html#visit">Visit</a></nav>
@@ -2328,7 +2331,7 @@ footer.fx{position:relative;z-index:1}
   <div class="g-wrap wide-x">
     <div class="sp-n2-hd"><div><p class="g-eb">02 <b>—</b> A night at Prime</p><h2 class="g-h">Noon to <em>3 AM.</em></h2></div><p class="g-p">Five moments from a regular night at the counter, from the lunch rush to last call.</p></div>
     <div class="sp-n2-line" aria-hidden="true"><i></i></div>
-    <div class="sp-n2" data-lenis-prevent-wheel-x>
+    <div class="sp-n2" data-lenis-prevent-wheel-x tabindex="0" role="region" aria-label="Our story timeline">
       <article class="sp-n2c" style="--d:0ms"><span class="sp-n2t">12 PM</span><div class="sp-n2ph"><img src="photos/prime-rice-bowl.jpg" alt="Prime rice bowl" loading="lazy"></div><h3>Doors open</h3><p>Lunch for the medical building upstairs and everyone on Michigan Ave.</p></article>
       <article class="sp-n2c" style="--d:90ms"><span class="sp-n2t">5 PM</span><div class="sp-n2ph"><img src="photos/night-classic.jpg" alt="Classic burger at night" loading="lazy"></div><h3>Families roll in</h3><p>Bowls big enough to share and a burger for every kid in the booth.</p></article>
       <article class="sp-n2c" style="--d:180ms"><span class="sp-n2t">9 PM</span><div class="sp-n2ph"><img src="photos/night-mexicana.jpg" alt="Mexicana burger at night" loading="lazy"></div><h3>The grill gets loud</h3><p>Hot Cheetos on the Mexicana, cheese pulls, tickets lining the rail.</p></article>
@@ -2415,10 +2418,10 @@ footer.fx{position:relative;z-index:1}
     <div class="fx-live" id="fxLive"><div class="led led-sm" id="led2wrap" aria-hidden="true"><div class="l1" id="ledB1">Today · Fri 30 Oct</div><div class="l2"><span id="ledB2">Open late, till 3 AM Fri-Sat · Michigan Ave ·</span></div></div><span class="fx-live-t">Our hours, live from Michigan Ave.</span><a class="btn btn-p shbtn btn-sm" data-dd="footer_live" href="https://www.doordash.com/store/prime-eatery-dearborn-2829646/?utm_source=primeeatery.com&amp;utm_medium=website&amp;utm_campaign=footer_live" target="_blank" rel="noopener">Order ahead <span class="arr">→</span></a></div>
     <div class="fx-top">
       <div class="fx-brand"><a class="fx-logo" href="index.html#top"><img src="brand/logo.png" alt="" width="44" height="44">Prime Eatery</a><p>Burgers, rice bowls, wings and shakes, cooked to order until late. A halal kitchen on Michigan Ave in Dearborn.</p><p class="fx-ad">13530 Michigan Ave #120 · entrance in back<br><a class="fx-a" href="tel:+13137577200"><span>(313) 757-7200</span></a></p></div>
-      <div class="fx-col"><h4>Eat</h4><ul><li><a class="fx-a" href="menu.html"><span>Full menu</span></a></li><li><a class="fx-a" href="https://www.doordash.com/store/prime-eatery-dearborn-2829646/?utm_source=primeeatery.com&utm_medium=website&utm_campaign=footer" target="_blank" rel="noopener"><span>Order ahead</span></a></li><li><a class="fx-a" href="index.html#visit"><span>Hours</span></a></li><li><a class="fx-a" href="index.html#catering"><span>Catering menu</span></a></li></ul></div>
-      <div class="fx-col"><h4>Prime</h4><ul><li><a class="fx-a" href="story.html"><span>Our story</span></a></li><li><a class="fx-a" href="index.html#catering"><span>Events we cater</span></a></li><li><a class="fx-a" href="index.html#reviews"><span>Reviews</span></a></li><li><a class="fx-a" href="https://www.google.com/maps/dir/?api=1&destination=Prime+Eatery+13530+Michigan+Ave+%23120+Dearborn+MI+48126" target="_blank" rel="noopener"><span>Directions</span></a></li></ul></div>
-      <div class="fx-col"><h4>Legal</h4><ul><li><a class="fx-a" href="legal.html"><span>Legal notice</span></a></li><li><a class="fx-a" href="privacy.html"><span>Privacy policy</span></a></li><li><a class="fx-a" href="terms.html"><span>Terms of use</span></a></li><li><a class="fx-a" href="social.html"><span>Social media disclaimer</span></a></li></ul></div>
-      <div class="fx-col"><h4>Social</h4><ul><li><a class="fx-a" href="https://www.instagram.com/primeeatery/" target="_blank" rel="noopener"><span>Instagram</span></a></li><li><a class="fx-a" href="https://www.google.com/search?q=Prime+Eatery+13530+Michigan+Ave+Dearborn+MI" target="_blank" rel="noopener"><span>Google reviews</span></a></li><li><a class="fx-a" href="https://www.doordash.com/store/prime-eatery-dearborn-2829646/?utm_source=primeeatery.com&utm_medium=website&utm_campaign=footer" target="_blank" rel="noopener"><span>DoorDash</span></a></li><li><a class="fx-a" href="mailto:PrimeEatery01@gmail.com"><span>Email us</span></a></li></ul></div>
+      <div class="fx-col"><h2>Eat</h2><ul><li><a class="fx-a" href="menu.html"><span>Full menu</span></a></li><li><a class="fx-a" href="https://www.doordash.com/store/prime-eatery-dearborn-2829646/?utm_source=primeeatery.com&utm_medium=website&utm_campaign=footer" target="_blank" rel="noopener"><span>Order ahead</span></a></li><li><a class="fx-a" href="index.html#visit"><span>Hours</span></a></li><li><a class="fx-a" href="index.html#catering"><span>Catering menu</span></a></li></ul></div>
+      <div class="fx-col"><h2>Prime</h2><ul><li><a class="fx-a" href="story.html"><span>Our story</span></a></li><li><a class="fx-a" href="index.html#catering"><span>Events we cater</span></a></li><li><a class="fx-a" href="index.html#reviews"><span>Reviews</span></a></li><li><a class="fx-a" href="https://www.google.com/maps/dir/?api=1&destination=Prime+Eatery+13530+Michigan+Ave+%23120+Dearborn+MI+48126" target="_blank" rel="noopener"><span>Directions</span></a></li></ul></div>
+      <div class="fx-col"><h2>Legal</h2><ul><li><a class="fx-a" href="legal.html"><span>Legal notice</span></a></li><li><a class="fx-a" href="privacy.html"><span>Privacy policy</span></a></li><li><a class="fx-a" href="terms.html"><span>Terms of use</span></a></li><li><a class="fx-a" href="social.html"><span>Social media disclaimer</span></a></li></ul></div>
+      <div class="fx-col"><h2>Social</h2><ul><li><a class="fx-a" href="https://www.instagram.com/primeeatery/" target="_blank" rel="noopener"><span>Instagram</span></a></li><li><a class="fx-a" href="https://www.google.com/search?q=Prime+Eatery+13530+Michigan+Ave+Dearborn+MI" target="_blank" rel="noopener"><span>Google reviews</span></a></li><li><a class="fx-a" href="https://www.doordash.com/store/prime-eatery-dearborn-2829646/?utm_source=primeeatery.com&utm_medium=website&utm_campaign=footer" target="_blank" rel="noopener"><span>DoorDash</span></a></li><li><a class="fx-a" href="mailto:PrimeEatery01@gmail.com"><span>Email us</span></a></li></ul></div>
     </div>
     <div class="fx-bot"><span class="fx-b-l">© 2026 Prime Eatery · All rights reserved</span><a class="fx-credit" href="https://frameworksstudio.net/" target="_blank" rel="noopener"><img class="fx-fw" src="brand/frameworks-credit.png" alt="FrameWorks Studio" width="121" height="24" onerror="this.outerHTML='<b>FrameWorks Studio</b>'"><i></i><span>Your entire brand forged into one powerful force.</span></a><span class="fx-b-r">100% halal · Made to order · Dearborn</span></div>
   </div>
